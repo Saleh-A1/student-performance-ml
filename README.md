@@ -31,5 +31,5 @@ Previous grades (especially G2) are the strongest predictors. Without them, abse
 2. Upload `student-mat.csv` to the Colab files panel
 3. Runtime → Run all
 
-## Authors
+## Author
 Saleh Abdulwarith
